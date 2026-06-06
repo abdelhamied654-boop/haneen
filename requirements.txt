@@ -1,0 +1,12 @@
+# =============================================================================
+# Telepresence Robot - WebSocket Relay Server
+# Production Dependencies
+# =============================================================================
+# Core ASGI framework for async WebSocket handling
+fastapi==0.115.12
+
+# High-performance ASGI server (uses uvloop on Linux for max throughput)
+uvicorn[standard]==0.34.3
+
+# WebSocket protocol implementation (transitive dep, pinned for stability)
+websockets==15.0.1
